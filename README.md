@@ -10,11 +10,11 @@ This repository holds the releases; the source is private.
 
 ## Download
 
-**Latest: 1.1.1**
+**Latest: 1.1.2**
 
-- [Wardogs-Recorder_1.1.1_x64-setup.exe](https://github.com/rxm96/wardogs-recorder-releases/releases/download/v1.1.1/Wardogs-Recorder_1.1.1_x64-setup.exe)
-- SHA-256: `a2a9cd101064be877b779735ae06520e62386870f5d44fdab6ee4630e84dbcec`
-- [VirusTotal scan](https://www.virustotal.com/gui/file/a2a9cd101064be877b779735ae06520e62386870f5d44fdab6ee4630e84dbcec)
+- [Wardogs-Recorder_1.1.2_x64-setup.exe](https://github.com/rxm96/wardogs-recorder-releases/releases/download/v1.1.2/Wardogs-Recorder_1.1.2_x64-setup.exe)
+- SHA-256: `00600bfe7d5f0055d776f495011c2279e67d4707582c86fe0f0e9ffd9b05991f`
+- [VirusTotal scan](https://www.virustotal.com/gui/file/00600bfe7d5f0055d776f495011c2279e67d4707582c86fe0f0e9ffd9b05991f)
 
 Every version: [releases](https://github.com/rxm96/wardogs-recorder-releases/releases).
 
