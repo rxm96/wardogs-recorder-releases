@@ -12,11 +12,11 @@ This repository holds the releases; the source is private.
 
 ## Download
 
-**Latest: 1.3.0**
+**Latest: 1.4.0**
 
-- [Wardogs-Recorder_1.3.0_x64-setup.exe](https://github.com/rxm96/wardogs-recorder-releases/releases/download/v1.3.0/Wardogs-Recorder_1.3.0_x64-setup.exe)
-- SHA-256: `76b9469ade381c6c6afe705e9a0a0976a0cbb320f3fc7a11884ea526fc8db1e5`
-- [VirusTotal scan](https://www.virustotal.com/gui/file/76b9469ade381c6c6afe705e9a0a0976a0cbb320f3fc7a11884ea526fc8db1e5)
+- [Wardogs-Recorder_1.4.0_x64-setup.exe](https://github.com/rxm96/wardogs-recorder-releases/releases/download/v1.4.0/Wardogs-Recorder_1.4.0_x64-setup.exe)
+- SHA-256: `b8c6bce198cf363b6e0035aeaff89d7df5ac000889a6a311cb2067ca56502015`
+- [VirusTotal scan](https://www.virustotal.com/gui/file/b8c6bce198cf363b6e0035aeaff89d7df5ac000889a6a311cb2067ca56502015)
 
 Every version: [releases](https://github.com/rxm96/wardogs-recorder-releases/releases).
 
@@ -110,8 +110,8 @@ endorsed by the makers of Wardogs or the OBS Project.
 ## Licences
 
 The installer carries FFmpeg and FFprobe (GPL v3, the "essentials" build from gyan.dev), the
-fonts Inter and Barlow (SIL Open Font License), and the open-source Rust crates and npm
-packages the app is built from (MIT, Apache-2.0 and others). Their licences are in
+fonts Inter, Barlow and Barlow Semi Condensed (SIL Open Font License), and the open-source
+Rust crates and npm packages the app is built from (MIT, Apache-2.0 and others). Their licences are in
 THIRD-PARTY-NOTICES.txt in the installation folder and under "Third-party licences" in the
 app's Settings. FFmpeg's source, `ffmpeg-9.0.2.tar.xz`, is attached to every
 release; the notices also hold a written offer of the complete source of the FFmpeg build.
