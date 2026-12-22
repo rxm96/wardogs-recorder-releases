@@ -1,3 +1,5 @@
+<p align="center"><img src="banner.png" alt="Wardogs Recorder: records your matches, finds your kills"></p>
+
 # Wardogs Recorder
 
 Wardogs Recorder is a Windows app for the PC shooter Wardogs. While OBS Studio records your
@@ -10,11 +12,11 @@ This repository holds the releases; the source is private.
 
 ## Download
 
-**Latest: 1.1.3**
+**Latest: 1.3.0**
 
-- [Wardogs-Recorder_1.1.3_x64-setup.exe](https://github.com/rxm96/wardogs-recorder-releases/releases/download/v1.1.3/Wardogs-Recorder_1.1.3_x64-setup.exe)
-- SHA-256: `bee745b53fa28b3191ec02b3ef96a3721a024c62bd429c8466453c750d844b03`
-- [VirusTotal scan](https://www.virustotal.com/gui/file/bee745b53fa28b3191ec02b3ef96a3721a024c62bd429c8466453c750d844b03)
+- [Wardogs-Recorder_1.3.0_x64-setup.exe](https://github.com/rxm96/wardogs-recorder-releases/releases/download/v1.3.0/Wardogs-Recorder_1.3.0_x64-setup.exe)
+- SHA-256: `76b9469ade381c6c6afe705e9a0a0976a0cbb320f3fc7a11884ea526fc8db1e5`
+- [VirusTotal scan](https://www.virustotal.com/gui/file/76b9469ade381c6c6afe705e9a0a0976a0cbb320f3fc7a11884ea526fc8db1e5)
 
 Every version: [releases](https://github.com/rxm96/wardogs-recorder-releases/releases).
 
