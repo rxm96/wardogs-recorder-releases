@@ -12,11 +12,11 @@ This repository holds the releases; the source is private.
 
 ## Download
 
-**Latest: 1.5.0**
+**Latest: 1.6.0**
 
-- [Wardogs-Recorder_1.5.0_x64-setup.exe](https://github.com/rxm96/wardogs-recorder-releases/releases/download/v1.5.0/Wardogs-Recorder_1.5.0_x64-setup.exe)
-- SHA-256: `7b18e1dd728fdf0d9e73acb434d996ddf69d05eb96762a4ee3ddb957c5af9e1b`
-- [VirusTotal scan](https://www.virustotal.com/gui/file/7b18e1dd728fdf0d9e73acb434d996ddf69d05eb96762a4ee3ddb957c5af9e1b)
+- [Wardogs-Recorder_1.6.0_x64-setup.exe](https://github.com/rxm96/wardogs-recorder-releases/releases/download/v1.6.0/Wardogs-Recorder_1.6.0_x64-setup.exe)
+- SHA-256: `748e28c2a6982a5970de995ef3feca7a9ac2896af62378f75b9609e1b434cda7`
+- [VirusTotal scan](https://www.virustotal.com/gui/file/748e28c2a6982a5970de995ef3feca7a9ac2896af62378f75b9609e1b434cda7)
 
 Every version: [releases](https://github.com/rxm96/wardogs-recorder-releases/releases).
 
@@ -88,11 +88,13 @@ thumbnails, the log) in `%APPDATA%\com.wardogs.recorder` and
 
 ## Privacy
 
-Nothing leaves your PC but the update check: the app asks this repository on GitHub for
+Unless you turn on "Shorts with AI", nothing leaves your PC but the update check: the app asks this repository on GitHub for
 `latest.json` a minute after start and every six hours, and downloads the installer from here
 when there is a new version. GitHub sees your IP address, as with any download. There is no
 telemetry, no account and no analytics. Your recordings and what the app reads from them, the
-opponents' names from the kill feed included, stay on your PC. A report reaches anyone only if
+opponents' names from the kill feed included, stay on your PC. "Shorts with AI" (Settings →
+App, off by default) lets AI apps on your PC, such as Claude, read them: what the AI reads,
+opponents' names and stills of your shorts included, goes to its maker. A report reaches anyone only if
 you paste it somewhere yourself.
 
 ## Report a problem
