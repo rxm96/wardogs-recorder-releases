@@ -2,10 +2,10 @@
 
 <p align="center">A Windows app that records your Wardogs matches through OBS and finds your kills, without touching the game.</p>
 
-<p align="center"><a href="https://github.com/rxm96/wardogs-recorder-releases/releases/download/v1.6.1/Wardogs-Recorder_1.6.1_x64-setup.exe"><img height="44" alt="Download Wardogs Recorder 1.6.1" src="https://img.shields.io/badge/Download-1.6.1-d1a23a?style=for-the-badge&labelColor=2b2b2b"></a></p>
+<p align="center"><a href="https://github.com/rxm96/wardogs-recorder-releases/releases/download/v1.7.0/Wardogs-Recorder_1.7.0_x64-setup.exe"><img height="44" alt="Download Wardogs Recorder 1.7.0" src="https://img.shields.io/badge/Download-1.7.0-d1a23a?style=for-the-badge&labelColor=2b2b2b"></a></p>
 
 <p align="center">
-  <a href="https://github.com/rxm96/wardogs-recorder-releases/releases/tag/v1.6.1">What's new</a> ·
+  <a href="https://github.com/rxm96/wardogs-recorder-releases/releases/tag/v1.7.0">What's new</a> ·
   <a href="#requirements">Requirements</a> ·
   <a href="https://github.com/rxm96/wardogs-recorder-releases/issues/new/choose">Report a problem</a>
 </p>
@@ -71,16 +71,16 @@
 
 ## Install
 
-1. Download [Wardogs-Recorder_1.6.1_x64-setup.exe](https://github.com/rxm96/wardogs-recorder-releases/releases/download/v1.6.1/Wardogs-Recorder_1.6.1_x64-setup.exe).
-   - SHA-256: `3a0aab16259955d13e2257b4f647b73d9117e5388ff4469b35fac45e7cf7e068`
-   - [VirusTotal scan](https://www.virustotal.com/gui/file/3a0aab16259955d13e2257b4f647b73d9117e5388ff4469b35fac45e7cf7e068)
+1. Download [Wardogs-Recorder_1.7.0_x64-setup.exe](https://github.com/rxm96/wardogs-recorder-releases/releases/download/v1.7.0/Wardogs-Recorder_1.7.0_x64-setup.exe).
+   - SHA-256: `33fc59517df844b83303dcdd44d11b729f51ace3d7038f9c6c5c14355db4f06e`
+   - [VirusTotal scan](https://www.virustotal.com/gui/file/33fc59517df844b83303dcdd44d11b729f51ace3d7038f9c6c5c14355db4f06e)
 2. Run it. Windows may show "Windows protected your PC": click **More info**, then **Run
    anyway**. The installer is not code-signed, so Windows doesn't know its publisher; the
    SHA-256 and the VirusTotal scan above are of exactly this file. Unsigned installers are
    often flagged by one or two heuristic engines on VirusTotal.
-3. On the first start a setup guide opens. It connects to OBS (port and password come from
-   OBS's own WebSocket settings), picks or adds the source that captures the game, and sets the
-   recording format.
+3. On the first start a setup guide opens. Press **Let's go**: it connects the app to OBS, adds
+   the game and sets how OBS records. If you already use OBS, it asks before it changes your scenes
+   or recording settings. If OBS isn't installed yet, it takes you to the download.
 
 The app installs for your Windows user and needs no administrator rights. From then on it
 updates itself: it looks for a new version a minute after start and every six hours,
@@ -92,8 +92,8 @@ This repository holds the releases; the source is private. Every version:
 ## Requirements
 
 - Windows 11. Windows 10 should work but has not been tried.
-- [OBS Studio](https://obsproject.com) 30.2 or newer with its WebSocket server turned on
-  (Tools → WebSocket Server Settings).
+- [OBS Studio](https://obsproject.com) 30.2 or newer. The setup guide turns on its
+  WebSocket server for you.
 - For chapter markers: the recording format Hybrid MP4 in OBS. The setup guide sets it; without
   it the kill list is still written.
 - The game in 16:9 at 1920×1080, or at 2560×1440 fitted into a 1920×1080 canvas in OBS. Other
@@ -108,7 +108,10 @@ This repository holds the releases; the source is private. Every version:
 
 Only what you ask for, in the setup guide, in Settings or on the Record page:
 
-- a game capture source named "Wardogs", if you let the guide add one;
+- its WebSocket server, turned on by the guide, and its first-start assistant, skipped if OBS never
+  ran before;
+- a game capture source named "Wardogs", if OBS has no game capture yet
+  (added without asking only to an OBS nobody has set up);
 - the recordings folder, resolution, quality, bitrate, codec and the format Hybrid MP4; a
   fixed bitrate also sets the streaming encoder and bitrate;
 - the encoder, if you take the offer to record with your graphics card instead of the processor;
