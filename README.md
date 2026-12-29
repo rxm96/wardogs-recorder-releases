@@ -2,10 +2,10 @@
 
 <p align="center">A Windows app that records your Wardogs matches through OBS and finds your kills, without touching the game.</p>
 
-<p align="center"><a href="https://github.com/rxm96/wardogs-recorder-releases/releases/download/v1.7.0/Wardogs-Recorder_1.7.0_x64-setup.exe"><img height="44" alt="Download Wardogs Recorder 1.7.0" src="https://img.shields.io/badge/Download-1.7.0-d1a23a?style=for-the-badge&labelColor=2b2b2b"></a></p>
+<p align="center"><a href="https://github.com/rxm96/wardogs-recorder-releases/releases/download/v1.8.0/Wardogs-Recorder_1.8.0_x64-setup.exe"><img height="44" alt="Download Wardogs Recorder 1.8.0" src="https://img.shields.io/badge/Download-1.8.0-d1a23a?style=for-the-badge&labelColor=2b2b2b"></a></p>
 
 <p align="center">
-  <a href="https://github.com/rxm96/wardogs-recorder-releases/releases/tag/v1.7.0">What's new</a> ·
+  <a href="https://github.com/rxm96/wardogs-recorder-releases/releases/tag/v1.8.0">What's new</a> ·
   <a href="#requirements">Requirements</a> ·
   <a href="https://github.com/rxm96/wardogs-recorder-releases/issues/new/choose">Report a problem</a>
 </p>
@@ -71,9 +71,9 @@
 
 ## Install
 
-1. Download [Wardogs-Recorder_1.7.0_x64-setup.exe](https://github.com/rxm96/wardogs-recorder-releases/releases/download/v1.7.0/Wardogs-Recorder_1.7.0_x64-setup.exe).
-   - SHA-256: `33fc59517df844b83303dcdd44d11b729f51ace3d7038f9c6c5c14355db4f06e`
-   - [VirusTotal scan](https://www.virustotal.com/gui/file/33fc59517df844b83303dcdd44d11b729f51ace3d7038f9c6c5c14355db4f06e)
+1. Download [Wardogs-Recorder_1.8.0_x64-setup.exe](https://github.com/rxm96/wardogs-recorder-releases/releases/download/v1.8.0/Wardogs-Recorder_1.8.0_x64-setup.exe).
+   - SHA-256: `04948adb68858e43194122b8c0a2d3b3e1a3678554fb1c2793f29af9ad4be61e`
+   - [VirusTotal scan](https://www.virustotal.com/gui/file/04948adb68858e43194122b8c0a2d3b3e1a3678554fb1c2793f29af9ad4be61e)
 2. Run it. Windows may show "Windows protected your PC": click **More info**, then **Run
    anyway**. The installer is not code-signed, so Windows doesn't know its publisher; the
    SHA-256 and the VirusTotal scan above are of exactly this file. Unsigned installers are
